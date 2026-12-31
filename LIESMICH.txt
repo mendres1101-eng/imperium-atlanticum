@@ -1,0 +1,7 @@
+Imperium Atlanticum als installierbare Web-App (PWA)
+
+1. Ordner-Inhalt (index.html, manifest.json, sw.js, Icons) auf einen kostenlosen HTTPS-Webspace laden,
+   z.B. per Drag & Drop bei Netlify Drop oder ueber GitHub Pages.
+2. Die Seite im Handy-Browser (Chrome) oeffnen -> Menue -> 'App installieren' / 'Zum Startbildschirm'.
+3. Fuer eine echte APK: auf pwabuilder.com die Webadresse eingeben, Android waehlen, Paket herunterladen.
+   (Signatur/Schluessel aus dem Paket aufbewahren, wenn du spaeter Updates veroeffentlichen willst.)
