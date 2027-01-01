@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Logo-Test</title></head>
+<body style="background:#0e1218;color:#dbe4ee;font:16px sans-serif;padding:12px">
+<h3>Logo-Test</h3><pre id="o">lade...</pre>
+<img id="a" src="Logo.png" style="width:120px;background:#333" alt="A"> <img id="b" src="/Logo.png?t=1" style="width:120px;background:#333" alt="B">
+<script>
+var o=document.getElementById('o'),L=[];function p(s){L.push(s);o.textContent=L.join('\n');}
+['a','b'].forEach(function(i){var e=document.getElementById(i);function r(){p('img '+i+': '+(e.complete?'fertig':'laedt')+' breite='+e.naturalWidth);}e.onload=r;e.onerror=function(){p('img '+i+': FEHLER');};setTimeout(r,3000);});
+fetch('Logo.png').then(function(r){p('fetch: '+r.status+' '+r.headers.get('content-type')+' len='+r.headers.get('content-length'));return r.arrayBuffer();}).then(function(b){var u=new Uint8Array(b.slice(0,8));p('bytes='+b.byteLength+' kopf='+Array.from(u).map(function(x){return x.toString(16)}).join(' '));}).catch(function(e){p('fetch FEHLER '+e);});
+p('sw: '+(navigator.serviceWorker&&navigator.serviceWorker.controller?'aktiv':'keiner'));
+</script></body></html>
