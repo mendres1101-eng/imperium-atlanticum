@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.onrender.imperium_atlanticum.twa",
-    "sha256_cert_fingerprints": ["86:24:25:44:40:ED:AC:57:E0:E9:FD:D7:FC:F5:10:4B:17:05:ED:A4:41:27:8B:2A:A4:11:24:92:4D:AC:F6:35"]
+    "sha256_cert_fingerprints": [
+      "9D:9C:D2:12:62:CB:80:AD:DC:0E:58:FB:51:DB:04:09:6F:86:F3:81:7C:9D:57:D9:FC:F7:82:4C:B9:CA:61:3D",
+      "86:24:25:44:40:ED:AC:57:E0:E9:FD:D7:FC:F5:10:4B:17:05:ED:A4:41:27:8B:2A:A4:11:24:92:4D:AC:F6:35"
+    ]
   }
 }]
